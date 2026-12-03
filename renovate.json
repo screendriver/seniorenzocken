@@ -47,7 +47,8 @@
 			"groupName": "Node.js",
 			"groupSlug": "nodejs",
 			"matchPackageNames": ["node", "public.ecr.aws/docker/library/node"],
-			"automerge": false
+			"automerge": false,
+			"minimumReleaseAge": null
 		}
 	]
 }
