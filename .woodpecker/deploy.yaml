@@ -9,7 +9,7 @@ labels:
 
 steps:
     - name: build
-      image: node:26.14.0
+      image: node:26.15.1
       commands:
           - npm clean-install
           - npx just compile
